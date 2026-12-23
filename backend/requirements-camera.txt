@@ -1,0 +1,5 @@
+# Optional dependencies for server-side facial expression analysis.
+# Best supported on Python 3.10 - 3.12 (TensorFlow wheels may lag on Python 3.13+).
+opencv-python-headless>=4.9.0
+deepface>=0.0.93
+tf-keras>=2.16.0

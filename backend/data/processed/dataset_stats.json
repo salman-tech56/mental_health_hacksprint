@@ -1,0 +1,279 @@
+{
+  "goemotions": {
+    "name": "GoEmotions (Google Research)",
+    "num_labels": 28,
+    "labels": [
+      "admiration",
+      "amusement",
+      "anger",
+      "annoyance",
+      "approval",
+      "caring",
+      "confusion",
+      "curiosity",
+      "desire",
+      "disappointment",
+      "disapproval",
+      "disgust",
+      "embarrassment",
+      "excitement",
+      "fear",
+      "gratitude",
+      "grief",
+      "joy",
+      "love",
+      "nervousness",
+      "optimism",
+      "pride",
+      "realization",
+      "relief",
+      "remorse",
+      "sadness",
+      "surprise",
+      "neutral"
+    ],
+    "task_type": "multi-label classification",
+    "splits": {
+      "train": {
+        "raw_rows": 43410,
+        "missing_rows": 0,
+        "empty_after_clean": 3,
+        "duplicates_removed": 389,
+        "final_rows": 43018,
+        "multi_label_rows": 7088,
+        "multi_label_pct": 16.48,
+        "avg_labels_per_row": 1.179
+      },
+      "dev": {
+        "raw_rows": 5426,
+        "missing_rows": 0,
+        "empty_after_clean": 0,
+        "duplicates_removed": 14,
+        "final_rows": 5412,
+        "multi_label_rows": 878,
+        "multi_label_pct": 16.22,
+        "avg_labels_per_row": 1.176
+      },
+      "test": {
+        "raw_rows": 5427,
+        "missing_rows": 0,
+        "empty_after_clean": 0,
+        "duplicates_removed": 15,
+        "final_rows": 5412,
+        "multi_label_rows": 837,
+        "multi_label_pct": 15.47,
+        "avg_labels_per_row": 1.167
+      }
+    },
+    "train_test_text_overlap": 93,
+    "train_dev_text_overlap": 101,
+    "label_distribution": {
+      "admiration": 5083,
+      "amusement": 2890,
+      "anger": 1950,
+      "annoyance": 3089,
+      "approval": 3676,
+      "caring": 1366,
+      "confusion": 1671,
+      "curiosity": 2719,
+      "desire": 801,
+      "disappointment": 1582,
+      "disapproval": 2579,
+      "disgust": 1012,
+      "embarrassment": 374,
+      "excitement": 1036,
+      "fear": 764,
+      "gratitude": 3229,
+      "grief": 96,
+      "joy": 1761,
+      "love": 2526,
+      "nervousness": 207,
+      "optimism": 1971,
+      "pride": 142,
+      "realization": 1382,
+      "relief": 182,
+      "remorse": 667,
+      "sadness": 1622,
+      "surprise": 1320,
+      "neutral": 17680
+    },
+    "top_5_labels": [
+      [
+        "neutral",
+        17680
+      ],
+      [
+        "admiration",
+        5083
+      ],
+      [
+        "approval",
+        3676
+      ],
+      [
+        "gratitude",
+        3229
+      ],
+      [
+        "annoyance",
+        3089
+      ]
+    ],
+    "bottom_5_labels": [
+      [
+        "grief",
+        96
+      ],
+      [
+        "pride",
+        142
+      ],
+      [
+        "relief",
+        182
+      ],
+      [
+        "nervousness",
+        207
+      ],
+      [
+        "embarrassment",
+        374
+      ]
+    ]
+  },
+  "dair_emotion": {
+    "name": "DAIR.AI Emotion (HuggingFace)",
+    "num_labels": 6,
+    "labels": [
+      "sadness",
+      "joy",
+      "love",
+      "anger",
+      "fear",
+      "surprise"
+    ],
+    "task_type": "single-label multi-class classification",
+    "splits": {
+      "train": {
+        "raw_rows": 16000,
+        "missing_rows": 0,
+        "empty_after_clean": 0,
+        "duplicates_removed": 1,
+        "final_rows": 15999
+      },
+      "validation": {
+        "raw_rows": 2000,
+        "missing_rows": 0,
+        "empty_after_clean": 0,
+        "duplicates_removed": 0,
+        "final_rows": 2000
+      },
+      "test": {
+        "raw_rows": 2000,
+        "missing_rows": 0,
+        "empty_after_clean": 0,
+        "duplicates_removed": 0,
+        "final_rows": 2000
+      }
+    },
+    "label_distribution": {
+      "sadness": 5797,
+      "joy": 6760,
+      "love": 1641,
+      "anger": 2709,
+      "fear": 2373,
+      "surprise": 719
+    }
+  },
+  "empathetic_dialogues": {
+    "name": "EmpatheticDialogues (Meta/Facebook Research)",
+    "task_type": "32-class nuanced emotional situation classification",
+    "splits": {
+      "train": {
+        "raw_first_turn_rows": 19533,
+        "duplicates_removed": 0,
+        "final_rows": 19533
+      },
+      "valid": {
+        "raw_first_turn_rows": 2770,
+        "duplicates_removed": 0,
+        "final_rows": 2770
+      },
+      "test": {
+        "raw_first_turn_rows": 2547,
+        "duplicates_removed": 0,
+        "final_rows": 2547
+      }
+    },
+    "num_labels": 32,
+    "labels": [
+      "afraid",
+      "angry",
+      "annoyed",
+      "anticipating",
+      "anxious",
+      "apprehensive",
+      "ashamed",
+      "caring",
+      "confident",
+      "content",
+      "devastated",
+      "disappointed",
+      "disgusted",
+      "embarrassed",
+      "excited",
+      "faithful",
+      "furious",
+      "grateful",
+      "guilty",
+      "hopeful",
+      "impressed",
+      "jealous",
+      "joyful",
+      "lonely",
+      "nostalgic",
+      "prepared",
+      "proud",
+      "sad",
+      "sentimental",
+      "surprised",
+      "terrified",
+      "trusting"
+    ],
+    "label_distribution": {
+      "afraid": 797,
+      "angry": 863,
+      "annoyed": 876,
+      "anticipating": 754,
+      "anxious": 774,
+      "apprehensive": 608,
+      "ashamed": 628,
+      "caring": 683,
+      "confident": 785,
+      "content": 737,
+      "devastated": 712,
+      "disappointed": 770,
+      "disgusted": 787,
+      "embarrassed": 740,
+      "excited": 938,
+      "faithful": 478,
+      "furious": 759,
+      "grateful": 815,
+      "guilty": 760,
+      "hopeful": 781,
+      "impressed": 805,
+      "jealous": 757,
+      "joyful": 770,
+      "lonely": 814,
+      "nostalgic": 759,
+      "prepared": 766,
+      "proud": 867,
+      "sad": 857,
+      "sentimental": 698,
+      "surprised": 1279,
+      "terrified": 782,
+      "trusting": 651
+    }
+  }
+}

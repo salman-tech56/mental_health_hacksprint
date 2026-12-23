@@ -1,0 +1,608 @@
+{
+  "trained_at_utc": "2026-12-22T16:53:47Z",
+  "goemotions": {
+    "selected_model": "LogisticRegression C=2.0 balanced (OneVsRest, dev-tuned per-class thresholds)",
+    "model_size_mb": 8.6,
+    "train_rows": 43018,
+    "dev_rows": 5412,
+    "test_rows": 5412,
+    "num_features": 40000,
+    "num_labels": 28,
+    "global_threshold": 0.55,
+    "class_thresholds": {
+      "admiration": 0.54,
+      "amusement": 0.44,
+      "anger": 0.62,
+      "annoyance": 0.44,
+      "approval": 0.56,
+      "caring": 0.62,
+      "confusion": 0.6,
+      "curiosity": 0.58,
+      "desire": 0.58,
+      "disappointment": 0.58,
+      "disapproval": 0.5,
+      "disgust": 0.6,
+      "embarrassment": 0.62,
+      "excitement": 0.55,
+      "fear": 0.58,
+      "gratitude": 0.62,
+      "grief": 0.55,
+      "joy": 0.58,
+      "love": 0.62,
+      "nervousness": 0.36,
+      "optimism": 0.62,
+      "pride": 0.55,
+      "realization": 0.6,
+      "relief": 0.38,
+      "remorse": 0.42,
+      "sadness": 0.62,
+      "surprise": 0.62,
+      "neutral": 0.48
+    },
+    "training_seconds": 49.68,
+    "comparison": [
+      {
+        "model": "ComplementNB (threshold=0.50)",
+        "micro_f1": 0.3764,
+        "macro_f1": 0.2032,
+        "samples_f1": 0.3488,
+        "hamming_loss": 0.0501
+      },
+      {
+        "model": "LogisticRegression C=1.0 (threshold=0.50)",
+        "micro_f1": 0.3875,
+        "macro_f1": 0.204,
+        "samples_f1": 0.2865,
+        "hamming_loss": 0.0347
+      },
+      {
+        "model": "LogisticRegression C=3.0 (global t=0.2)",
+        "micro_f1": 0.5557,
+        "macro_f1": 0.4172,
+        "samples_f1": 0.5554,
+        "hamming_loss": 0.039
+      },
+      {
+        "model": "LogisticRegression C=3.0 (dev-tuned per-class thresholds)",
+        "micro_f1": 0.5543,
+        "macro_f1": 0.4235,
+        "samples_f1": 0.5382,
+        "hamming_loss": 0.0377
+      },
+      {
+        "model": "LogisticRegression C=2.0 balanced (dev-tuned thresholds)",
+        "micro_f1": 0.5225,
+        "macro_f1": 0.4563,
+        "samples_f1": 0.5323,
+        "hamming_loss": 0.0482
+      }
+    ],
+    "test_metrics": {
+      "micro_precision": 0.445,
+      "micro_recall": 0.6326,
+      "micro_f1": 0.5225,
+      "macro_precision": 0.4125,
+      "macro_recall": 0.5333,
+      "macro_f1": 0.4563,
+      "samples_f1": 0.5323,
+      "weighted_f1": 0.5359,
+      "hamming_loss": 0.0482,
+      "subset_accuracy": 0.2831,
+      "per_class": {
+        "admiration": {
+          "support": 503,
+          "predicted": 642,
+          "precision": 0.5545,
+          "recall": 0.7078,
+          "f1": 0.6218
+        },
+        "amusement": {
+          "support": 264,
+          "predicted": 337,
+          "precision": 0.6914,
+          "recall": 0.8826,
+          "f1": 0.7754
+        },
+        "anger": {
+          "support": 198,
+          "predicted": 215,
+          "precision": 0.414,
+          "recall": 0.4495,
+          "f1": 0.431
+        },
+        "annoyance": {
+          "support": 320,
+          "predicted": 783,
+          "precision": 0.198,
+          "recall": 0.4844,
+          "f1": 0.2811
+        },
+        "approval": {
+          "support": 351,
+          "predicted": 534,
+          "precision": 0.2547,
+          "recall": 0.3875,
+          "f1": 0.3073
+        },
+        "caring": {
+          "support": 134,
+          "predicted": 190,
+          "precision": 0.2263,
+          "recall": 0.3209,
+          "f1": 0.2654
+        },
+        "confusion": {
+          "support": 153,
+          "predicted": 259,
+          "precision": 0.2896,
+          "recall": 0.4902,
+          "f1": 0.3641
+        },
+        "curiosity": {
+          "support": 284,
+          "predicted": 387,
+          "precision": 0.3618,
+          "recall": 0.493,
+          "f1": 0.4173
+        },
+        "desire": {
+          "support": 83,
+          "predicted": 95,
+          "precision": 0.3789,
+          "recall": 0.4337,
+          "f1": 0.4045
+        },
+        "disappointment": {
+          "support": 151,
+          "predicted": 181,
+          "precision": 0.232,
+          "recall": 0.2781,
+          "f1": 0.253
+        },
+        "disapproval": {
+          "support": 267,
+          "predicted": 604,
+          "precision": 0.2384,
+          "recall": 0.5393,
+          "f1": 0.3307
+        },
+        "disgust": {
+          "support": 123,
+          "predicted": 129,
+          "precision": 0.4729,
+          "recall": 0.4959,
+          "f1": 0.4841
+        },
+        "embarrassment": {
+          "support": 37,
+          "predicted": 29,
+          "precision": 0.3103,
+          "recall": 0.2432,
+          "f1": 0.2727
+        },
+        "excitement": {
+          "support": 102,
+          "predicted": 200,
+          "precision": 0.24,
+          "recall": 0.4706,
+          "f1": 0.3179
+        },
+        "fear": {
+          "support": 78,
+          "predicted": 84,
+          "precision": 0.631,
+          "recall": 0.6795,
+          "f1": 0.6543
+        },
+        "gratitude": {
+          "support": 342,
+          "predicted": 348,
+          "precision": 0.8879,
+          "recall": 0.9035,
+          "f1": 0.8957
+        },
+        "grief": {
+          "support": 6,
+          "predicted": 7,
+          "precision": 0.4286,
+          "recall": 0.5,
+          "f1": 0.4615
+        },
+        "joy": {
+          "support": 161,
+          "predicted": 231,
+          "precision": 0.4632,
+          "recall": 0.6646,
+          "f1": 0.5459
+        },
+        "love": {
+          "support": 237,
+          "predicted": 273,
+          "precision": 0.707,
+          "recall": 0.8143,
+          "f1": 0.7569
+        },
+        "nervousness": {
+          "support": 23,
+          "predicted": 41,
+          "precision": 0.2195,
+          "recall": 0.3913,
+          "f1": 0.2812
+        },
+        "optimism": {
+          "support": 186,
+          "predicted": 206,
+          "precision": 0.5291,
+          "recall": 0.586,
+          "f1": 0.5561
+        },
+        "pride": {
+          "support": 16,
+          "predicted": 11,
+          "precision": 0.5455,
+          "recall": 0.375,
+          "f1": 0.4444
+        },
+        "realization": {
+          "support": 145,
+          "predicted": 167,
+          "precision": 0.2754,
+          "recall": 0.3172,
+          "f1": 0.2949
+        },
+        "relief": {
+          "support": 11,
+          "predicted": 41,
+          "precision": 0.0976,
+          "recall": 0.3636,
+          "f1": 0.1538
+        },
+        "remorse": {
+          "support": 56,
+          "predicted": 97,
+          "precision": 0.5052,
+          "recall": 0.875,
+          "f1": 0.6405
+        },
+        "sadness": {
+          "support": 156,
+          "predicted": 181,
+          "precision": 0.4586,
+          "recall": 0.5321,
+          "f1": 0.4926
+        },
+        "surprise": {
+          "support": 141,
+          "predicted": 172,
+          "precision": 0.3895,
+          "recall": 0.4752,
+          "f1": 0.4281
+        },
+        "neutral": {
+          "support": 1786,
+          "predicted": 2531,
+          "precision": 0.5488,
+          "recall": 0.7777,
+          "f1": 0.6435
+        }
+      }
+    }
+  },
+  "dair_emotion": {
+    "selected_model": "CalibratedLinearSVC",
+    "model_size_mb": 3.73,
+    "train_rows": 15999,
+    "val_rows": 2000,
+    "test_rows": 2000,
+    "labels": [
+      "anger",
+      "fear",
+      "joy",
+      "love",
+      "sadness",
+      "surprise"
+    ],
+    "training_seconds": 22.83,
+    "comparison": [
+      {
+        "model": "ComplementNB",
+        "val_macro_f1": 0.8501,
+        "test_accuracy": 0.8725,
+        "test_macro_f1": 0.8187,
+        "test_weighted_f1": 0.8709
+      },
+      {
+        "model": "LogisticRegression",
+        "val_macro_f1": 0.8605,
+        "test_accuracy": 0.8805,
+        "test_macro_f1": 0.84,
+        "test_weighted_f1": 0.8818
+      },
+      {
+        "model": "CalibratedLinearSVC",
+        "val_macro_f1": 0.8682,
+        "test_accuracy": 0.884,
+        "test_macro_f1": 0.8294,
+        "test_weighted_f1": 0.8836
+      }
+    ],
+    "test_metrics": {
+      "accuracy": 0.884,
+      "macro_precision": 0.8348,
+      "macro_recall": 0.8246,
+      "macro_f1": 0.8294,
+      "weighted_f1": 0.8836,
+      "per_class": {
+        "anger": {
+          "precision": 0.8845,
+          "recall": 0.8909,
+          "f1": 0.8877,
+          "support": 275
+        },
+        "fear": {
+          "precision": 0.8768,
+          "recall": 0.8259,
+          "f1": 0.8506,
+          "support": 224
+        },
+        "joy": {
+          "precision": 0.9011,
+          "recall": 0.918,
+          "f1": 0.9095,
+          "support": 695
+        },
+        "love": {
+          "precision": 0.7485,
+          "recall": 0.7673,
+          "f1": 0.7578,
+          "support": 159
+        },
+        "sadness": {
+          "precision": 0.9259,
+          "recall": 0.9243,
+          "f1": 0.9251,
+          "support": 581
+        },
+        "surprise": {
+          "precision": 0.6721,
+          "recall": 0.6212,
+          "f1": 0.6457,
+          "support": 66
+        }
+      },
+      "confusion_matrix": [
+        [
+          245,
+          5,
+          8,
+          1,
+          16,
+          0
+        ],
+        [
+          6,
+          185,
+          7,
+          0,
+          15,
+          11
+        ],
+        [
+          3,
+          2,
+          638,
+          37,
+          8,
+          7
+        ],
+        [
+          2,
+          0,
+          32,
+          122,
+          1,
+          2
+        ],
+        [
+          19,
+          8,
+          14,
+          3,
+          537,
+          0
+        ],
+        [
+          2,
+          11,
+          9,
+          0,
+          3,
+          41
+        ]
+      ]
+    }
+  },
+  "empathetic_dialogues": {
+    "selected_model": "TF-IDF + LogisticRegression (C=3.0)",
+    "model_size_mb": 8.51,
+    "train_rows": 19533,
+    "valid_rows": 2770,
+    "test_rows": 2547,
+    "num_labels": 32,
+    "labels": [
+      "afraid",
+      "angry",
+      "annoyed",
+      "anticipating",
+      "anxious",
+      "apprehensive",
+      "ashamed",
+      "caring",
+      "confident",
+      "content",
+      "devastated",
+      "disappointed",
+      "disgusted",
+      "embarrassed",
+      "excited",
+      "faithful",
+      "furious",
+      "grateful",
+      "guilty",
+      "hopeful",
+      "impressed",
+      "jealous",
+      "joyful",
+      "lonely",
+      "nostalgic",
+      "prepared",
+      "proud",
+      "sad",
+      "sentimental",
+      "surprised",
+      "terrified",
+      "trusting"
+    ],
+    "training_seconds": 37.52,
+    "test_metrics": {
+      "accuracy": 0.5049,
+      "top3_accuracy": 0.7687,
+      "macro_f1": 0.4967,
+      "weighted_f1": 0.4985
+    }
+  },
+  "support_requirement": {
+    "selected_model": "Word (1,2) + Char (3,5) TF-IDF + LogisticRegression",
+    "model_size_mb": 0.15,
+    "total_rows": 140,
+    "examples_per_class": 20,
+    "labels": [
+      "action_plan",
+      "clarification",
+      "emotional_support",
+      "encouragement",
+      "explanation",
+      "practical_suggestions",
+      "professional_resources"
+    ],
+    "evaluation_method": "5-fold Stratified Cross-Validation",
+    "training_seconds": 1.19,
+    "cv_metrics": {
+      "accuracy": 0.6286,
+      "macro_precision": 0.6251,
+      "macro_recall": 0.6286,
+      "macro_f1": 0.6242,
+      "weighted_f1": 0.6242,
+      "per_class": {
+        "action_plan": {
+          "precision": 0.6522,
+          "recall": 0.75,
+          "f1": 0.6977,
+          "support": 20
+        },
+        "clarification": {
+          "precision": 0.55,
+          "recall": 0.55,
+          "f1": 0.55,
+          "support": 20
+        },
+        "emotional_support": {
+          "precision": 0.4091,
+          "recall": 0.45,
+          "f1": 0.4286,
+          "support": 20
+        },
+        "encouragement": {
+          "precision": 0.5,
+          "recall": 0.35,
+          "f1": 0.4118,
+          "support": 20
+        },
+        "explanation": {
+          "precision": 0.7143,
+          "recall": 0.75,
+          "f1": 0.7317,
+          "support": 20
+        },
+        "practical_suggestions": {
+          "precision": 0.8,
+          "recall": 0.8,
+          "f1": 0.8,
+          "support": 20
+        },
+        "professional_resources": {
+          "precision": 0.75,
+          "recall": 0.75,
+          "f1": 0.75,
+          "support": 20
+        }
+      },
+      "confusion_matrix": [
+        [
+          15,
+          1,
+          0,
+          2,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          11,
+          7,
+          0,
+          2,
+          0,
+          0
+        ],
+        [
+          1,
+          4,
+          9,
+          4,
+          1,
+          0,
+          1
+        ],
+        [
+          4,
+          2,
+          4,
+          7,
+          0,
+          2,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          0,
+          15,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          2,
+          16,
+          2
+        ],
+        [
+          2,
+          1,
+          1,
+          1,
+          0,
+          0,
+          15
+        ]
+      ]
+    },
+    "note": "Compact manually labelled academic dataset (20 examples per class). Combined with contextual cues and uncertainty thresholding at inference time."
+  }
+}

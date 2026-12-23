@@ -1,0 +1,41 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: 'Plus Jakarta Sans', Inter, system-ui, sans-serif;
+  }
+
+  body {
+    background:
+      radial-gradient(circle at 8% 12%, rgba(201, 221, 244, 0.45), transparent 42%),
+      radial-gradient(circle at 92% 18%, rgba(223, 214, 247, 0.50), transparent 44%),
+      radial-gradient(circle at 50% 95%, rgba(230, 240, 250, 0.60), transparent 45%),
+      #f8fbff;
+    min-height: 100vh;
+  }
+}
+
+@layer components {
+  .glass-card {
+    @apply bg-white/85 backdrop-blur-md border border-slate-200/70 rounded-2xl shadow-soft;
+  }
+
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl bg-gradient-to-r from-calm-600 to-lavender-600 px-5 py-2.5 text-sm font-semibold text-white shadow-sm transition-all duration-200 hover:brightness-105 hover:shadow-md active:scale-[0.99] disabled:opacity-55 disabled:cursor-not-allowed;
+  }
+
+  .btn-secondary {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl border border-calm-200 bg-white px-4 py-2 text-sm font-semibold text-calm-700 transition-all duration-200 hover:bg-calm-50 hover:border-calm-300 active:scale-[0.99] disabled:opacity-55 disabled:cursor-not-allowed;
+  }
+
+  .badge-calm {
+    @apply inline-flex items-center gap-1 rounded-full bg-calm-100 px-2.5 py-0.5 text-xs font-semibold text-calm-700;
+  }
+
+  .badge-lavender {
+    @apply inline-flex items-center gap-1 rounded-full bg-lavender-100 px-2.5 py-0.5 text-xs font-semibold text-lavender-700;
+  }
+}

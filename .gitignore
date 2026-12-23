@@ -1,0 +1,11 @@
+node_modules/
+frontend/dist/
+__pycache__/
+*.pyc
+.pytest_cache/
+.env
+backend/data/raw/
+backend/data/processed/*.csv
+backend/data/support.db
+backend/data/support.db-journal
+.DS_Store
